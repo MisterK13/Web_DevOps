@@ -1,0 +1,68 @@
+# Docker
+docker-compose.override.yml
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+*.pyo
+.python-version
+
+# Virtual Environment
+venv/
+env/
+.venv/
+.env/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Логи
+*.log
+logs/
+
+# Временные файлы
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup
+
+# Git
+*.orig
+
+# Docker volumes
+volumes/
+data/
+
+# Environment variables
+.env.local
+.env.production
